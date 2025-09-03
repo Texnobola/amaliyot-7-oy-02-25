@@ -1,0 +1,29 @@
+{
+    "shapes": [
+        {
+            "number": 1,
+            "name": "Circle",
+            "type": "circle",
+            "radius": 40,
+            "color": "orange",
+            "position": { "x": 80, "y": 120 }
+        },
+        {
+            "number": 2,
+            "name": "Square",
+            "type": "square",
+            "size": 60,
+            "color": "purple",
+            "position": { "x": 220, "y": 180 }
+        },
+        {
+            "number": 3,
+            "name": "Triangle",
+            "type": "triangle",
+            "base": 70,
+            "height": 50,
+            "color": "cyan",
+            "position": { "x": 350, "y": 90 }
+        }
+    ]
+}
